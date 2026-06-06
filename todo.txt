@@ -1,0 +1,64 @@
+3.	1 -while {}
+	detriti
+5.	conflict between < > and , ]
+6.	vson parse
+7.	velid cli
+8.	thread chiusi puntatori da deleteare 
+9.	spaghetti declaration
+10.	instance of hard function
+11.	else if / else
+12. threads params pass
+13.	@ pack avoided also in case of @{ } same with < 3 @b >
+14.	atomic { }
+
+INTEGRITY + BUG
+	mutex per ogni luogo d azione (cursori, heap, ecc.)
+	<x (chiamata con oggetto indiretto di un thread)
+	thread object type
+	%i  // -map residui
+	circular references
+	pop e push all'interno di map
+	thread concurrency collapse	 or deadlock
+	check INT_MAX boundaries
+
+PERFORMANCE:
+	avoid emp and damp in hard functions (which are static)
+		and with static objects
+	recycler
+	if already undefined avoid scouting
+	
+	cache bar
+	
+ELEGANCE
+	evaluate if change again #static with & (& is now used to explicit refernces)
+	static session interrupt with \
+	better goto rather then [ ?
+
+CMP:
+	perma token id anti slide of compilation (to help correct token in alert of velid-compile errors)
+	env nesting correctness
+	{ and } correctness (not detected if { is not closed)
+	#static with functional operators (-for ...)
+	no multiple object before >>
+	importing mutex
+	final polish if --alt option
+	if rules
+	for rules
+	, ] rules
+	#static with all rules
+	spread rules
+	substiture all map[ ] with map.at( ) to ensure no object created
+	-debug log on file
+
+MORE
+	tfind with lowerbound
+	do while
+	unused dynamic imported code to garbage
+	if with only 1 instruction (no brackets)
+	it modifiable
+	++ e --
+	-filter
+	object destructoring
+	multi push back
+	ternary if operator ? : 
+	continue

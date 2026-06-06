@@ -1,0 +1,19 @@
+'hello' -echoln
+*x
+'ok' >> x
+x -echoln
+
+0 >> *count
+
+foo:
+	10 -for {
+		'[' $0 ']' 'this is a simple sync function ' count -echoln
+		count 1 -sum >> count
+		100 -sleep
+	}
+:foo
+
+'x' -foo
+'y' -foo
+
+
